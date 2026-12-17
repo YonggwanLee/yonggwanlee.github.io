@@ -61,7 +61,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: # fill in your GoatCounter ID
+    id: yonggwanlee # https://yonggwanlee.goatcounter.com (대시보드는 로그인한 본인만 열람)
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
